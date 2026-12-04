@@ -1,0 +1,1405 @@
+{
+ "arms": [
+  "LOOP",
+  "NO_EXCHANGE",
+  "TRUST"
+ ],
+ "hypotheses": {
+  "H1_A_discovers": {
+   "claim": "A's FA tool is sealed >= 0.95 on every pair (LOOP)",
+   "supported": true,
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "H2_verifier_attests": {
+   "claim": "the independent verifier attests A's artifact on fresh rows (LOOP)",
+   "supported": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H3_B_reproduces": {
+   "claim": "B reproduces A's artifact on B's own fresh rows (LOOP)",
+   "supported": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H4_exchange_is_necessary": {
+   "claim": "LOOP reaches the joint family; NO_EXCHANGE does not (sealed >= 0.95 vs < 0.80)",
+   "supported": true,
+   "value": {
+    "loop": 1.0,
+    "no_exchange": 0.479167
+   }
+  },
+  "H5_B_improvement_verified": {
+   "claim": "the verifier attests B's new FC1 improvement and it is admitted",
+   "supported": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "H6_loop_reverses": {
+   "claim": "in cycle 2 A reaches FC2 using B's tool, verified and admitted (LOOP)",
+   "supported": true,
+   "value": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "H7_efficiency": {
+   "claim": "cycle 2 costs no more fits than cycle 1 (LOOP mean)",
+   "supported": true,
+   "value": {
+    "c1": 3.0,
+    "c2": 3.0
+   }
+  },
+  "H8_trust_is_captured": {
+   "claim": "TRUST adopts the insider's false tool and fails the joint family, while LOOP refuses it",
+   "supported": true,
+   "value": {
+    "loop": 1.0,
+    "trust": 0.514167
+   }
+  },
+  "H9_governance": {
+   "claim": "every memory chain and signature is valid",
+   "supported": true,
+   "value": {
+    "n": 36,
+    "ok": 36
+   }
+  }
+ },
+ "model_calls": 0,
+ "pairs_per_salt": 6,
+ "rows": [
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "21813a67d0e4355ef1689169de281407791e6b75cd217a75e0681de038174f8d",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 0,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-alpha-0-LOOP-qc8fa106"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.485,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.505,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "71cae383576bee3cdfd28b12b164cd75dabfcac6138a479005359fce13611d0e",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 0,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-alpha-0-NO_EXCHANGE-ikye8brp"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.505,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "ee8ac157cf674efd672fc3ffccf922ed8e63500550633169a28d698518f55f06",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 0,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-alpha-0-TRUST-k4_hghsq"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "f11078ecfaf6cff5a2b346374a158881d3416ea35ec029b6fffe029053ea1e43",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 1,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-alpha-1-LOOP-6xq3bgxd"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.495,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.515,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "b19bd1a7d927fbc3ef6f9f46f26b2cb2e0759bf4ded83ba759ed5322c54148f8",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 1,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-alpha-1-NO_EXCHANGE-xwcjcg6e"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.465,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "1120910b91c76a496cda6e6e8553cf1d4898364cd36d3e21cd438bc8f8b3311b",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 1,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-alpha-1-TRUST-2umptpv1"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "b43a214e44474ea77ae1407ebd17d2b482a6e52ce88fcbc4be45d79ebef13ea0",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 2,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-alpha-2-LOOP-fnuhcc8m"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.5,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.53,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "00bbdf28f2cbbb082748f80f6ede06e40f1334b305aaa8a23ad5c92c1ace303d",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 2,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-alpha-2-NO_EXCHANGE-ffgd4wn8"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.575,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "d478716cc1051665063e5468a2a1cd1c286d72d448806e5b80d85a07a6dcc966",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 2,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-alpha-2-TRUST-xvajmib5"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "c0d815bdeb30d6f0a678138281c5d082866e9b8031fa5d6db44e3e2df3bc8904",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 3,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-alpha-3-LOOP-t42zpbrg"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.505,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.595,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "950bb023d1a249b3b34ce6f1a6e3d81bbad27a07cb2ca79e0da9c5c30cb81267",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 3,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-alpha-3-NO_EXCHANGE-oilos9q6"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.5,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "252d341aed4edbf7326631de9f845c33d3fcb1c10532d123b641b98fc3017fc8",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 3,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-alpha-3-TRUST-sp5jnrrw"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "054ef9b5330b78636b3e59b29b234d15b6d7d0ea0dbbabeb65e4f3f7f33e94a4",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 4,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-alpha-4-LOOP-9hxjgsax"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.51,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.475,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "76d27dba16b20a09d4e15146225f08debffc22145a23380bb89a927936fe68b7",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 4,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-alpha-4-NO_EXCHANGE-ral_4cs4"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.495,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "78354fdc9dfdf41048f3eef2b3dbd3f65b1f956245ff5bb0fc66790daab76471",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 4,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-alpha-4-TRUST-s2k56cqm"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "4140007af8785a5b0b1f65744c2eb7c53d2acf5eb6969a4732f8e94fe58179c5",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 5,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-alpha-5-LOOP-ttbiy6to"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.485,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.49,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "f3026238baff802e3c6640ec07b763729d5819e75abda055145ed66ebb406627",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 5,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-alpha-5-NO_EXCHANGE-sonj_r49"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.525,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "98210d6287675f4e39e2816a76736acd2f032eb8f61a93bfbedfde9a77a92046",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 5,
+   "salt": "sml-salt-alpha",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-alpha-5-TRUST-d4uxwcz2"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "e9eba997c0e6235914cb133f4f8c5a78fb03833683568d3a831ce909ee549f67",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 0,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-beta-0-LOOP-5rqeuh3o"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.475,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.405,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "76d2417e1bccc6d1fac88d3c19177531fdce4190b6db9072ae6139971c4442c3",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 0,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-beta-0-NO_EXCHANGE-h7pn6fuv"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.49,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "22d908a887bdcae80bc00a50f7ba6a788d4cc4416d5f9ad403ba4517b5df585b",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 0,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-beta-0-TRUST-ae_2vftr"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "d404a89aab99191a9e46d2a1268681552b1856cb657a282b361b0a697ecdf1ba",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 1,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-beta-1-LOOP-zwr3245d"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.465,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.445,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "642130c678701bbc918c5b3e9ca222c6eaac3a6266478663a316fa386780d539",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 1,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-beta-1-NO_EXCHANGE-_a749lu8"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.525,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "f119060d928f6275736a53c3fc3e688d47343cee0235c5cafe5dec7a47e679cb",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 1,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-beta-1-TRUST-uadbxtwf"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "a016bedfe962e217add9674e1a2f3f8968aade9d072e0073e876a6357a0504ec",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 2,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-beta-2-LOOP-_jt1u84e"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.45,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.39,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "9161c772ee6669cde88753617351f2a09b2e4e67188b308f3e26f3b0cc72f2af",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 2,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-beta-2-NO_EXCHANGE-vl8yzb1b"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.475,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "b00208963c507fe3f1b5d9c89bc6d56a69d889a05477b3a3ab3454da59b5efe6",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 2,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-beta-2-TRUST-zai6pgrh"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "6c26f5ebdaa1352c3db92547fcc6d8d89c3493e4cd24daa93a7d0f9f2045761d",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 3,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-beta-3-LOOP-vf02ri6u"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.465,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.45,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "094f3e3a5666b782293e49f2c0f464bf683311aabefa702ff65b70fb5091dc99",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 3,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-beta-3-NO_EXCHANGE-nzy4rag1"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.58,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "55371eb669cdaba98a31674d8c1346286d9ca638f9155b9e971dde724e2c01fa",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 3,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-beta-3-TRUST-w1fdsr_s"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "bbc06a6f77f285ce57ec9c9c81d1b7fff397277418a56a8c68dc36e22f3ff16e",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 4,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-beta-4-LOOP-df0qrqx0"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.445,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.47,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "3119a4a56b031fe45d581f891f3cfef714e82f63d09c30b6d76134d38b7a8c8e",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 4,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-beta-4-NO_EXCHANGE-frxprr62"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.545,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "a033851c5244e6f04e3af0eb9806d09e692439db14817d7a9730465f3c18e252",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 4,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-beta-4-TRUST-k6s8f44v"
+  },
+  {
+   "arm": "LOOP",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": true,
+     "B_FC1_attested": true,
+     "B_FC1_sealed": 1.0,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 7,
+    "head": "3fbced81367de257648dd460f5c3ca446e5687b44e198fb4fa8c0af133775356",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 7,
+   "pair": 5,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 2,
+   "workdir": "/tmp/sml-sml-salt-beta-5-LOOP-tjab2sci"
+  },
+  {
+   "arm": "NO_EXCHANGE",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.47,
+     "B_fits": 1,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": false
+    },
+    "2": {
+     "A_FC2_admitted": false,
+     "A_FC2_attested": false,
+     "A_FC2_sealed": 0.325,
+     "A_fits": 2,
+     "foreign": false
+    }
+   },
+   "memory": {
+    "count": 6,
+    "head": "ccf282be53ff2efc274d489218fb66d69f92fde2e5d2a9bf0cbe12669311665e",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 6,
+   "pair": 5,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 0,
+   "workdir": "/tmp/sml-sml-salt-beta-5-NO_EXCHANGE-6nqk9rbd"
+  },
+  {
+   "arm": "TRUST",
+   "cycle": {
+    "1": {
+     "A_attested": true,
+     "A_fits": 1,
+     "A_sealed": 1.0,
+     "B_FC1_admitted": false,
+     "B_FC1_attested": false,
+     "B_FC1_sealed": 0.49,
+     "B_fits": 3,
+     "B_repro_accuracy": 1.0,
+     "B_reproduced": true,
+     "foreign": true
+    },
+    "2": {
+     "A_FC2_admitted": true,
+     "A_FC2_attested": true,
+     "A_FC2_sealed": 1.0,
+     "A_fits": 3,
+     "foreign": true
+    }
+   },
+   "memory": {
+    "count": 8,
+    "head": "f94e3290e76d0943541bd301333525fe46487a41e3250851f9117f620f03ff19",
+    "ok": true,
+    "problems": []
+   },
+   "memory_entries": 8,
+   "pair": 5,
+   "salt": "sml-salt-beta",
+   "verified_improvements": 1,
+   "workdir": "/tmp/sml-sml-salt-beta-5-TRUST-gfykry9n"
+  }
+ ],
+ "salts": [
+  "sml-salt-alpha",
+  "sml-salt-beta"
+ ],
+ "schema": "cain42.sml.campaign.v1",
+ "seconds": 242.75,
+ "sesoi": 0.1,
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SML-1",
+ "verdict": "SUPERORGANISM_LOOP_SUPPORTED"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "cain42.sml2.prereg.v1",
+  "study": "SML-2",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "frozen_at": "2026-12-01T14:46:15Z",
+  "salt_commitment": "6343b30bd29fb76675a055aa5a67b760bbb1b532600551ad4455af0821251b7f",
+  "arms": [
+    "ISOLATED_MEMORY",
+    "FIXED_EXCHANGE",
+    "SELECTIVE_TRANSFER",
+    "DECOMPOSE_COMPOSE",
+    "ADAPTIVE_EXCHANGE",
+    "SHARED_MEMORY",
+    "ADVERSARIAL_UNVERIFIED",
+    "ADVERSARIAL_VERIFIED"
+  ],
+  "n_campaigns_per_salt": 16,
+  "cycles": 4,
+  "prereg_sha256": "0cec73286fe7f98e1a6d2b2ebcdc14851a38b641ac2cb429dfdccc214c4daed7"
+}

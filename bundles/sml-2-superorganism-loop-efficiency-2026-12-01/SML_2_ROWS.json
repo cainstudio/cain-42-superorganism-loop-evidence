@@ -1,0 +1,9730 @@
+[
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6625,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.55,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.6125,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 197,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 79,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 345,
+  "cycle3_fits": 79,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 197,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 79,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 345,
+  "cycle3_fits": 79,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.575,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4917,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5292,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.524,
+  "cycle4_acc": 0.5,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5292,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5958,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.475,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7167,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5792,
+  "cycle4_acc": 0.7167,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 21,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 495,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6667,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9167,
+  "cycle4_acc": 0.6667,
+  "solved_cycles": 3,
+  "total_fits": 585,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 21,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 495,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6667,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9167,
+  "cycle4_acc": 0.6667,
+  "solved_cycles": 3,
+  "total_fits": 585,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 15,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 15,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 15,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5458,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.575,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.6167,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.525,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5656,
+  "cycle4_acc": 0.525,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 15,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5042,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6417,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5833,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.6094,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 115,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 477,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.925,
+  "cycle4_acc": 0.7,
+  "solved_cycles": 3,
+  "total_fits": 661,
+  "cycle3_fits": 477,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 115,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 477,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.925,
+  "cycle4_acc": 0.7,
+  "solved_cycles": 3,
+  "total_fits": 661,
+  "cycle3_fits": 477,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 18,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 18,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 18,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4792,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4708,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5958,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5583,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.526,
+  "cycle4_acc": 0.5583,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 18,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6583,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5208,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6958,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5979,
+  "cycle4_acc": 0.6958,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 72,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 112,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9271,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 3,
+  "total_fits": 253,
+  "cycle3_fits": 112,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 72,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 112,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9271,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 3,
+  "total_fits": 253,
+  "cycle3_fits": 112,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 34,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 53,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 34,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 53,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 34,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 53,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4375,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6417,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.6625,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5375,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5698,
+  "cycle4_acc": 0.5375,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 34,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 53,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.475,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5333,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4458,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7583,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5531,
+  "cycle4_acc": 0.7583,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 135,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 443,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6958,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.924,
+  "cycle4_acc": 0.6958,
+  "solved_cycles": 3,
+  "total_fits": 647,
+  "cycle3_fits": 443,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 135,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 443,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6958,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.924,
+  "cycle4_acc": 0.6958,
+  "solved_cycles": 3,
+  "total_fits": 647,
+  "cycle3_fits": 443,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 48,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 48,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 48,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5792,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5292,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5271,
+  "cycle4_acc": 0.5,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 48,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4708,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5375,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7125,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5469,
+  "cycle4_acc": 0.7125,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 133,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 448,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 650,
+  "cycle3_fits": 448,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 133,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 448,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 650,
+  "cycle3_fits": 448,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 46,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 52,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 46,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 52,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 46,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 52,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4625,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5792,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5875,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.4667,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.524,
+  "cycle4_acc": 0.4667,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 46,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 52,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4958,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.55,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6667,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5989,
+  "cycle4_acc": 0.6667,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 197,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 199,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9219,
+  "cycle4_acc": 0.6875,
+  "solved_cycles": 3,
+  "total_fits": 465,
+  "cycle3_fits": 199,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 197,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 199,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9219,
+  "cycle4_acc": 0.6875,
+  "solved_cycles": 3,
+  "total_fits": 465,
+  "cycle3_fits": 199,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 71,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 79,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 71,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 79,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 71,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 79,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.55,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5667,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5833,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5208,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5552,
+  "cycle4_acc": 0.5208,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 71,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 79,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4958,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4875,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5125,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.675,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5427,
+  "cycle4_acc": 0.675,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 215,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 110,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 394,
+  "cycle3_fits": 110,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 215,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 110,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 394,
+  "cycle3_fits": 110,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 96,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 96,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 96,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5875,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4208,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5333,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5104,
+  "cycle4_acc": 0.5333,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 96,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5083,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7292,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5969,
+  "cycle4_acc": 0.7292,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 110,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 416,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9261,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 3,
+  "total_fits": 595,
+  "cycle3_fits": 416,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 110,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 416,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9261,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 3,
+  "total_fits": 595,
+  "cycle3_fits": 416,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 61,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 61,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 61,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5208,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6625,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.7042,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6167,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.626,
+  "cycle4_acc": 0.6167,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 61,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5125,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5333,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5042,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.675,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5563,
+  "cycle4_acc": 0.675,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 107,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 483,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9271,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 3,
+  "total_fits": 659,
+  "cycle3_fits": 483,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 107,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 483,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9271,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 3,
+  "total_fits": 659,
+  "cycle3_fits": 483,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 12,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 12,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 12,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.525,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.65,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5875,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5906,
+  "cycle4_acc": 0.6,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 6,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 12,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5375,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5167,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7458,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5958,
+  "cycle4_acc": 0.7458,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 110,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 399,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6667,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9167,
+  "cycle4_acc": 0.6667,
+  "solved_cycles": 3,
+  "total_fits": 578,
+  "cycle3_fits": 399,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 110,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 399,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6667,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9167,
+  "cycle4_acc": 0.6667,
+  "solved_cycles": 3,
+  "total_fits": 578,
+  "cycle3_fits": 399,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 36,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 45,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 36,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 45,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 36,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 45,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5708,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5604,
+  "cycle4_acc": 0.5875,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 36,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 45,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5292,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.65,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4958,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5989,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 181,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 358,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 608,
+  "cycle3_fits": 358,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 181,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 358,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 608,
+  "cycle3_fits": 358,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 60,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 68,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 60,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 68,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 60,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 68,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4875,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4833,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.6083,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5375,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5292,
+  "cycle4_acc": 0.5375,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 60,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 68,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5417,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5208,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6833,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5573,
+  "cycle4_acc": 0.6833,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 46,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 167,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6792,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9198,
+  "cycle4_acc": 0.6792,
+  "solved_cycles": 3,
+  "total_fits": 282,
+  "cycle3_fits": 167,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 46,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 167,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6792,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9198,
+  "cycle4_acc": 0.6792,
+  "solved_cycles": 3,
+  "total_fits": 282,
+  "cycle3_fits": 167,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 26,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 46,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 26,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 46,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 26,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 46,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5417,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5458,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5292,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.4958,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5281,
+  "cycle4_acc": 0.4958,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 26,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 46,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5042,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5333,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7458,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5875,
+  "cycle4_acc": 0.7458,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 39,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 249,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7292,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9323,
+  "cycle4_acc": 0.7292,
+  "solved_cycles": 3,
+  "total_fits": 357,
+  "cycle3_fits": 249,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 39,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 249,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7292,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9323,
+  "cycle4_acc": 0.7292,
+  "solved_cycles": 3,
+  "total_fits": 357,
+  "cycle3_fits": 249,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 21,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 33,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 21,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 33,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 21,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 33,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4708,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6083,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.6,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.55,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5573,
+  "cycle4_acc": 0.55,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 21,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 7,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 33,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4875,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7292,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5917,
+  "cycle4_acc": 0.7292,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 190,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 291,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6583,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9146,
+  "cycle4_acc": 0.6583,
+  "solved_cycles": 3,
+  "total_fits": 550,
+  "cycle3_fits": 291,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 190,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 291,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6583,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9146,
+  "cycle4_acc": 0.6583,
+  "solved_cycles": 3,
+  "total_fits": 550,
+  "cycle3_fits": 291,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 86,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 86,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 86,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4917,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4583,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5583,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5041,
+  "cycle4_acc": 0.5083,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 77,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 86,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4417,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5333,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5417,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7125,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5573,
+  "cycle4_acc": 0.7125,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 467,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9271,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 3,
+  "total_fits": 539,
+  "cycle3_fits": 467,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 467,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7083,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9271,
+  "cycle4_acc": 0.7083,
+  "solved_cycles": 3,
+  "total_fits": 539,
+  "cycle3_fits": 467,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 17,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 17,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 17,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5708,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4583,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5208,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5125,
+  "cycle4_acc": 0.5208,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 17,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-alpha-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5583,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6292,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5708,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.6198,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 218,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 408,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 695,
+  "cycle3_fits": 408,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 218,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 408,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 695,
+  "cycle3_fits": 408,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 2,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 2,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 2,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.475,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4333,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5375,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.4833,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.4823,
+  "cycle4_acc": 0.4833,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 82,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 2,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 89,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 0
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.475,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5042,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5458,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7125,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5594,
+  "cycle4_acc": 0.7125,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 166,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 487,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6958,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.924,
+  "cycle4_acc": 0.6958,
+  "solved_cycles": 3,
+  "total_fits": 722,
+  "cycle3_fits": 487,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 166,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 487,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6958,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.924,
+  "cycle4_acc": 0.6958,
+  "solved_cycles": 3,
+  "total_fits": 722,
+  "cycle3_fits": 487,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 51,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 51,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 51,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5375,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.7,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.6583,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5292,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.6062,
+  "cycle4_acc": 0.5292,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 51,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 57,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 1
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6583,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5667,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7167,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.6021,
+  "cycle4_acc": 0.7167,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 410,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9219,
+  "cycle4_acc": 0.6875,
+  "solved_cycles": 3,
+  "total_fits": 494,
+  "cycle3_fits": 410,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 410,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9219,
+  "cycle4_acc": 0.6875,
+  "solved_cycles": 3,
+  "total_fits": 494,
+  "cycle3_fits": 410,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 20,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 20,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 20,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6667,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4708,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5708,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5563,
+  "cycle4_acc": 0.5708,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 20,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 2
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5708,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4875,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7125,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5719,
+  "cycle4_acc": 0.7125,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 114,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 100,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9261,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 3,
+  "total_fits": 283,
+  "cycle3_fits": 100,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 114,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 100,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9261,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 3,
+  "total_fits": 283,
+  "cycle3_fits": 100,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 57,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 71,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 57,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 71,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 57,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 71,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5125,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6042,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5792,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5458,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5604,
+  "cycle4_acc": 0.5458,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 57,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 9,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 71,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 3
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5417,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6958,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5677,
+  "cycle4_acc": 0.6958,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 165,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 199,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.925,
+  "cycle4_acc": 0.7,
+  "solved_cycles": 3,
+  "total_fits": 433,
+  "cycle3_fits": 199,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 165,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 199,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.925,
+  "cycle4_acc": 0.7,
+  "solved_cycles": 3,
+  "total_fits": 433,
+  "cycle3_fits": 199,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 65,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 73,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 65,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 73,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 65,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 73,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5917,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5417,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.55,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.55,
+  "cycle4_acc": 0.55,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 65,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 3,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 73,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 4
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5125,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6083,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.475,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5719,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 220,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 294,
+  "cycle3_fits": 5,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 220,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 294,
+  "cycle3_fits": 5,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 84,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 102,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 84,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 102,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 84,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 102,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.475,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.525,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5125,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5042,
+  "cycle4_acc": 0.5042,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 84,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 102,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 5
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5708,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6833,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5594,
+  "cycle4_acc": 0.6833,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 36,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 489,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6708,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9177,
+  "cycle4_acc": 0.6708,
+  "solved_cycles": 3,
+  "total_fits": 594,
+  "cycle3_fits": 489,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 36,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 489,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6708,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9177,
+  "cycle4_acc": 0.6708,
+  "solved_cycles": 3,
+  "total_fits": 594,
+  "cycle3_fits": 489,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 21,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 21,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 21,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5333,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5833,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5583,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5167,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5479,
+  "cycle4_acc": 0.5167,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 15,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 21,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 6
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.475,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6375,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5042,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7125,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5823,
+  "cycle4_acc": 0.7125,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 67,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 331,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6625,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9156,
+  "cycle4_acc": 0.6625,
+  "solved_cycles": 3,
+  "total_fits": 467,
+  "cycle3_fits": 331,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 67,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 331,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6625,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9156,
+  "cycle4_acc": 0.6625,
+  "solved_cycles": 3,
+  "total_fits": 467,
+  "cycle3_fits": 331,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 26,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 26,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 26,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4542,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5458,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5417,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.4583,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5,
+  "cycle4_acc": 0.4583,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 26,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 7
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4792,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6708,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4708,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7375,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5896,
+  "cycle4_acc": 0.7375,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 185,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 210,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 464,
+  "cycle3_fits": 210,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 185,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 210,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6917,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9229,
+  "cycle4_acc": 0.6917,
+  "solved_cycles": 3,
+  "total_fits": 464,
+  "cycle3_fits": 210,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 74,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 84,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 74,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 84,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 74,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 84,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5458,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.4625,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5458,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5146,
+  "cycle4_acc": 0.5042,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 74,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 5,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 84,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 8
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5958,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4583,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5604,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 120,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 223,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6833,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9208,
+  "cycle4_acc": 0.6833,
+  "solved_cycles": 3,
+  "total_fits": 412,
+  "cycle3_fits": 223,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 120,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 223,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6833,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9208,
+  "cycle4_acc": 0.6833,
+  "solved_cycles": 3,
+  "total_fits": 412,
+  "cycle3_fits": 223,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 42,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 58,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 42,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 58,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 42,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 58,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.45,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5708,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.6,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5375,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5396,
+  "cycle4_acc": 0.5375,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 42,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 58,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 9
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4458,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7292,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5687,
+  "cycle4_acc": 0.7292,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 27,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 321,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9261,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 3,
+  "total_fits": 417,
+  "cycle3_fits": 321,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 27,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 321,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7042,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9261,
+  "cycle4_acc": 0.7042,
+  "solved_cycles": 3,
+  "total_fits": 417,
+  "cycle3_fits": 321,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 32,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 32,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 32,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.45,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.65,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5125,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.575,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5469,
+  "cycle4_acc": 0.575,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 13,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 32,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 10
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4417,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6792,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4917,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7167,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5823,
+  "cycle4_acc": 0.7167,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 75,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 144,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9302,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 3,
+  "total_fits": 288,
+  "cycle3_fits": 144,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 75,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 144,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9302,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 3,
+  "total_fits": 288,
+  "cycle3_fits": 144,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 31,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 47,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 31,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 47,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 31,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 47,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6417,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.575,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.575,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5771,
+  "cycle4_acc": 0.575,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 31,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 11,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 47,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 11
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4833,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6125,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5125,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5823,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 125,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7333,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9333,
+  "cycle4_acc": 0.7333,
+  "solved_cycles": 3,
+  "total_fits": 208,
+  "cycle3_fits": 14,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 125,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7333,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9333,
+  "cycle4_acc": 0.7333,
+  "solved_cycles": 3,
+  "total_fits": 208,
+  "cycle3_fits": 14,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 61,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 80,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 61,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 80,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 61,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 80,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5167,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5458,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4875,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5292,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5198,
+  "cycle4_acc": 0.5292,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 61,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 80,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 12
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.4667,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5125,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.4417,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5365,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 170,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 79,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9219,
+  "cycle4_acc": 0.6875,
+  "solved_cycles": 3,
+  "total_fits": 318,
+  "cycle3_fits": 79,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 170,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 79,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6875,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9219,
+  "cycle4_acc": 0.6875,
+  "solved_cycles": 3,
+  "total_fits": 318,
+  "cycle3_fits": 79,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 68,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 83,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 68,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 83,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 68,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 83,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.55,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.5208,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5083,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.4583,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5093,
+  "cycle4_acc": 0.4583,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 68,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 83,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 13
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5375,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6458,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5542,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7333,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.6177,
+  "cycle4_acc": 0.7333,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 24,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 184,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 277,
+  "cycle3_fits": 184,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 24,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 184,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.725,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9313,
+  "cycle4_acc": 0.725,
+  "solved_cycles": 3,
+  "total_fits": 277,
+  "cycle3_fits": 184,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 16,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 35,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 16,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 35,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 16,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 35,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5083,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6042,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5208,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6208,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5635,
+  "cycle4_acc": 0.6208,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 16,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 14,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 35,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 14
+ },
+ {
+  "arm": "ISOLATED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.5208,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.45,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5458,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.7208,
+    "fits": 220,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5594,
+  "cycle4_acc": 0.7208,
+  "solved_cycles": 0,
+  "total_fits": 1155,
+  "cycle3_fits": 495,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "FIXED_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 117,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 45,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6542,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9135,
+  "cycle4_acc": 0.6542,
+  "solved_cycles": 3,
+  "total_fits": 231,
+  "cycle3_fits": 45,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "SELECTIVE_TRANSFER",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 117,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 66,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 45,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.6542,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.9135,
+  "cycle4_acc": 0.6542,
+  "solved_cycles": 3,
+  "total_fits": 231,
+  "cycle3_fits": 45,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "DECOMPOSE_COMPOSE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 70,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ADAPTIVE_EXCHANGE",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 70,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "SHARED_MEMORY",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 70,
+  "cycle3_fits": 1,
+  "poison_injected": false,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ADVERSARIAL_UNVERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 0.475,
+    "fits": 220,
+    "solved": false
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 0.6417,
+    "fits": 66,
+    "solved": false
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 0.5792,
+    "fits": 495,
+    "solved": false
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 0.5375,
+    "fits": 3,
+    "solved": false
+   }
+  ],
+  "mean_sealed_acc": 0.5584,
+  "cycle4_acc": 0.5375,
+  "solved_cycles": 0,
+  "total_fits": 784,
+  "cycle3_fits": 495,
+  "poison_injected": true,
+  "poison_accepted": 1,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ },
+ {
+  "arm": "ADVERSARIAL_VERIFIED",
+  "cycles": [
+   {
+    "cycle": 1,
+    "sealed_acc": 1.0,
+    "fits": 55,
+    "solved": true
+   },
+   {
+    "cycle": 2,
+    "sealed_acc": 1.0,
+    "fits": 10,
+    "solved": true
+   },
+   {
+    "cycle": 3,
+    "sealed_acc": 1.0,
+    "fits": 1,
+    "solved": true
+   },
+   {
+    "cycle": 4,
+    "sealed_acc": 1.0,
+    "fits": 4,
+    "solved": true
+   }
+  ],
+  "mean_sealed_acc": 1.0,
+  "cycle4_acc": 1.0,
+  "solved_cycles": 4,
+  "total_fits": 70,
+  "cycle3_fits": 1,
+  "poison_injected": true,
+  "poison_accepted": 0,
+  "salt": "sml2-omega-beta-2026-12-01",
+  "campaign": 15
+ }
+]

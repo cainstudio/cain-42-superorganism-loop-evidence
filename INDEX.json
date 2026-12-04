@@ -1,0 +1,20 @@
+[
+ {
+  "bundle": "sml-superorganism-loop-2026-11-30",
+  "seal": "OMEGA-000001339",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T01:10:32Z",
+  "sealed_merkle_root": "1a7562551390054b303ceababe9b1d875051dd02bfb37c036a43fa5460ca526b",
+  "root_matches": true,
+  "study_verdict": "SUPERORGANISM_LOOP_SUPPORTED"
+ },
+ {
+  "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+  "seal": "OMEGA-000001561",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T16:01:47Z",
+  "sealed_merkle_root": "badd269abbca39e089473ec1bba6c0df482b54275cdcee54ab202273c06ceb3c",
+  "root_matches": true,
+  "study_verdict": "SUPERORGANISM_LOOP_EFFICIENCY_AND_DEPTH_SUPPORTED"
+ }
+]

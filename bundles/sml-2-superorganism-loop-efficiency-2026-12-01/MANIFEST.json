@@ -1,0 +1,21 @@
+{
+  "schema": "cain42.omega_inf2.manifest.v1",
+  "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+  "study": "SML-2",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "generated_at": "2026-12-01T15:44:06Z",
+  "merkle_root": "badd269abbca39e089473ec1bba6c0df482b54275cdcee54ab202273c06ceb3c",
+  "public_key_hex": "a07b54403b624b18ebcc8a6d582b6f610e4ce146abe7b262cc4e093c01e1109f",
+  "files": {
+    "GOVERNED_LEDGER.json": "c62f6c19cac6fb76bdbc51e8372f566077220899b1e020ee4d63f18fad34b123",
+    "LIMITATIONS.md": "0f79080849530c2afea1770af9f869a1e1f6af06beee6c3d177bf6c1af1c3e7c",
+    "PREREGISTRATION.json": "9d947706f2e78ecdb2ff637f43dff7168ab57239ab4df7779d195312171e4b44",
+    "SALTS_REVEALED.json": "9eb27c4906a98b2f8cb285b79a3d2c470b470dffe5452ac057fb2063b5948e6d",
+    "SML_2_REPORT.json": "43b5e88e6b1f1c5d8edc2458d24216058bd117963418eb752163f5117d81221a",
+    "SML_2_ROWS.json": "dd80e867a232fe60bc8fb5661671b85e6cc2974babae710735bcdc58a974c829",
+    "SOURCE_PROVENANCE.json": "56d7264cbc411cecee81be73be5e0360a23dd11b854283118f2d4bb94d02fbaa",
+    "verify_sml_2_offline.py": "2202671531ff577414744bc5431524afede7ed0105f94a9a25cdbd001f765f85"
+  },
+  "signature_hex": "24538eb95774d76d82fdc6b882defa11528a8d6835b4c22fb0d04288c21db9295040491eac94fedb541571af9dd201d73c49ca8a764d7e3756ef7901fac0380d"
+}

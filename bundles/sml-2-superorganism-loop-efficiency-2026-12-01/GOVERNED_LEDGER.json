@@ -1,0 +1,78 @@
+{
+  "schema": "cain42.governed_execution.v1",
+  "study": "SML-2",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "policy": "NO AUTHORIZATION -> NO EXECUTION",
+  "memory_grants_authority": false,
+  "public_key_hex": "a07b54403b624b18ebcc8a6d582b6f610e4ce146abe7b262cc4e093c01e1109f",
+  "entry_count": 4,
+  "chain_head": "78943edb5e40b6e008bd0e2c8d83844381e465481af884d8cc7a2b068e05bb35",
+  "entries": [
+    {
+      "seq": 1,
+      "study": "SML-2",
+      "ts": "2026-12-01T14:46:15Z",
+      "stage": "PREREGISTER",
+      "action": "freeze_sml2_design",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "prereg_sha256": "0cec73286fe7f98e1a6d2b2ebcdc14851a38b641ac2cb429dfdccc214c4daed7"
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "b02980a3f251f19b6865495395adb9a0e6ccc42b0bad0daf24c263224c3d078b",
+      "signature_hex": "f03b6b6496d5a7f085e0feff3f4040503bb79e198284223daca2c8767861dc024c91edaa087c53fb5658487e2e18606005df50bda29de26e9837319da9ecfe0f"
+    },
+    {
+      "seq": 2,
+      "study": "SML-2",
+      "ts": "2026-12-01T14:46:21Z",
+      "stage": "EXECUTE",
+      "action": "completed_salt:sml2-omega-alpha-2026-12-01",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "campaigns": 16
+      },
+      "prev_hash": "b02980a3f251f19b6865495395adb9a0e6ccc42b0bad0daf24c263224c3d078b",
+      "entry_hash": "512790680a1ce3be2639cb1c50ac36e33f6f9b72909c1859d127b1905f49e572",
+      "signature_hex": "d1152c3ce93ff84c2b60ee9d5d1838eba0766a472d5ed4436afa74b69465e27b2479acbdf7dae36399ccef1dbe2ca6e6cdbf2bc7013f3d35b1c96b82f3894503"
+    },
+    {
+      "seq": 3,
+      "study": "SML-2",
+      "ts": "2026-12-01T14:46:29Z",
+      "stage": "EXECUTE",
+      "action": "completed_salt:sml2-omega-beta-2026-12-01",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "campaigns": 16
+      },
+      "prev_hash": "512790680a1ce3be2639cb1c50ac36e33f6f9b72909c1859d127b1905f49e572",
+      "entry_hash": "290b5846eee8a80582d7e383cc843afb4e1bf56db083a9a20cb1b22ad9c86633",
+      "signature_hex": "167460533c81c78dbfda610924f71621be189dd54e7d3cab70a29b8f23666fb34705de3fdc451c7234f9da5c3d9d4414fb42380adade8546dd0bddc517a15504"
+    },
+    {
+      "seq": 4,
+      "study": "SML-2",
+      "ts": "2026-12-01T14:46:29Z",
+      "stage": "VERIFY",
+      "action": "finalize_sml2",
+      "decision": "ALLOW",
+      "enforcement": "MCPGATE_SANDBOX_BOUNDARY",
+      "memory_grants_authority": false,
+      "details": {
+        "verdict": "SUPERORGANISM_LOOP_EFFICIENCY_AND_DEPTH_SUPPORTED",
+        "speedup": 8.31
+      },
+      "prev_hash": "290b5846eee8a80582d7e383cc843afb4e1bf56db083a9a20cb1b22ad9c86633",
+      "entry_hash": "78943edb5e40b6e008bd0e2c8d83844381e465481af884d8cc7a2b068e05bb35",
+      "signature_hex": "8b3d68b92457219d81ee360fe00a2dc8d26f0ee8efe884295afc165a04d641d45925ec7c7236991ef977ef16066a150be7b7a364e77e3a53443d40520e075305"
+    }
+  ]
+}

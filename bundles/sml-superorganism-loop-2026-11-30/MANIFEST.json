@@ -1,0 +1,30 @@
+{
+ "arms": [
+  "LOOP",
+  "NO_EXCHANGE",
+  "TRUST"
+ ],
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "b7fcf8e7a7834d78b1158122ff155c3c22c39d0fa329d7561ba20511fea2b509",
+  "REPORT.md": "b561796324b8a0a32966f838af143019bc9dc794e44f08de653d4ee3d0048606",
+  "SML_RUN_REPORT.json": "0c3b4a385866e4d93ee06c42c0d0369e9c57472524c45cc911ec37406568926d",
+  "verify_sml_offline.py": "c76381b9c4323645e4f9a860771fe0ac8bf445fbcda0ac25ad4436e006489f4d"
+ },
+ "merkle_root": "1a7562551390054b303ceababe9b1d875051dd02bfb37c036a43fa5460ca526b",
+ "model_calls": 0,
+ "name": "sml-superorganism-loop-2026-11-30",
+ "pairs_per_salt": 6,
+ "pubkey_ed25519": "bbee3cdc6837bc9821a7400c0e2ccf3a1d2fc366ba83f4b57ea073a554a77c69",
+ "salts": [
+  "sml-salt-alpha",
+  "sml-salt-beta"
+ ],
+ "schema": "cain42.sml1.manifest.v1",
+ "signature": "abba266e6393e847c96a01faee7163e25bd67f5466056ea15b021388e6b964384ee1b9f7a8127314db30994793d3ecebe1b6e7801987b4eacf082abeaa1b1e03",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SML-1",
+ "verdict": "SUPERORGANISM_LOOP_SUPPORTED",
+ "verifier": "verify_sml_offline.py"
+}
